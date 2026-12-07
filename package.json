@@ -1,0 +1,32 @@
+{
+  "name": "mbti-16personalities-zh-questions",
+  "version": "1.0.0",
+  "description": "中文版 MBTI 16 型人格 60 题本土化表达优化题库与原版对照 — 来自 16personalities.fun",
+  "type": "module",
+  "main": "./src/questions.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/questions.mjs"
+    },
+    "./baseline": {
+      "types": "./src/index.d.ts",
+      "import": "./src/baseline-questions.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/questions.test.mjs",
+    "compare": "node scripts/compare.mjs"
+  },
+  "keywords": [
+    "mbti",
+    "16personalities",
+    "personality-test",
+    "mbti-questions",
+    "zh-cn"
+  ],
+  "homepage": "https://www.16personalities.fun",
+  "license": "MIT"
+}
+
